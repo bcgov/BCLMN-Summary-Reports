@@ -12,8 +12,8 @@ output:
       before_body: includes/navbar.html
       after_body: includes/footer.html
 params:
-  title: "Lake Report"
-  ems_id: "0500615"
+  title: "Williams Lake"
+  ems_id: "0603019"
   from_date: "2017-01-01"
   parameter_file: "parameters_with_BCWQG_AquaticLife.csv"
   save_csv: false   # also write this lake's data to <ems_id>_data_<date>.csv
